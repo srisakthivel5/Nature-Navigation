@@ -1,0 +1,32 @@
+{
+  "submissions": [
+    {
+      "id": "usr-1798017807602",
+      "name": "Coconut Stall",
+      "category": "tender_coconut",
+      "group": "hydration",
+      "lat": 11.081053159895747,
+      "lng": 76.99111998081209,
+      "address": "Thudiyalur - Saravanampatty Road, Sarvanampatti, Ward 28, North Zone, Coimbatore, Coimbatore North, Coimbatore, Tamil Nadu, 641035, India",
+      "description": "User-submitted real-world location.",
+      "openingHours": null,
+      "accessibility": "public",
+      "waterAvailable": "available",
+      "seatingAvailable": false,
+      "shadeAvailable": "partial",
+      "additionalInfo": null,
+      "photo": null,
+      "contributorId": "exp-jq30i25u",
+      "submittedAt": "2026-12-23T09:23:27.602Z",
+      "lastUpdated": "2026-12-23T09:41:26.113Z",
+      "verificationStatus": "pending_verification",
+      "dataClass": "user_contributed",
+      "source": "User Contribution (Pending Verification)"
+    }
+  ],
+  "reports": [],
+  "patches": {},
+  "favourites": [],
+  "visited": [],
+  "updatedAt": "2026-12-23T09:41:26.117Z"
+}
